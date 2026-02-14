@@ -1,0 +1,9 @@
+
+{
+  "name": "Lumina AI Studio",
+  "description": "A world-class creative suite powered by Gemini, featuring real-time multimodal chat, image generation, and live audio interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
